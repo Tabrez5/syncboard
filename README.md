@@ -1,4 +1,4 @@
-# TaskFlow
+# SyncBoard
 
 A real-time collaborative task management app built with the MERN stack and Socket.io. Drag and drop tasks across columns, collaborate with your team live, and track progress across multiple boards.
 
@@ -32,7 +32,7 @@ A real-time collaborative task management app built with the MERN stack and Sock
 ```bash
 cd backend
 npm install
-cp .env.example .env
+cp .env
 ```
 
 Fill in your `.env`:
@@ -52,7 +52,7 @@ npm run dev
 ```bash
 cd frontend
 npm install
-cp .env.example .env
+cp .env
 ```
 
 Fill in your `.env`:
